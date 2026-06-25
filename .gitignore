@@ -1,0 +1,10 @@
+# Credenziali e configurazioni locali del database
+.env
+config.local.php
+config.php
+connect.php
+database_connect.php
+
+# File di sistema temporanei
+.DS_Store
+Thumbs.db
