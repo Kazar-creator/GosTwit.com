@@ -1,0 +1,57 @@
+.login {
+  align-items: center; 
+  text-align: center;
+  margin: 0 auto;
+  border-color: rgb(129, 71, 0);
+  background-color: #d9b99b;
+  padding: 200px;
+}
+
+.text {
+    margin: 40px;
+    
+    padding: 10px;
+}
+
+.div1 {
+    border-color: rgb(129, 71, 0);
+    background-color: #e4d5b7;
+    width: 330px;
+    height: 420px;
+    border-radius: 30px;;
+    align-items: center; 
+    text-align: center;
+    margin: 0 auto;
+}
+
+.div2 {
+    border-color: rgb(129, 71, 0);
+    background-color: #e4d5b7;
+    width: 330px;
+    height: 480px;
+    border-radius: 30px;;
+    align-items: center; 
+    text-align: center;
+    margin: 0 auto;
+}
+
+.text1 {
+    margin-top: 20px;
+    padding: 10px;
+    width: 250px;
+}
+
+.text2 {
+    margin-top: 60px;
+    margin-bottom: 40px;
+    padding: 10px;
+    width: 250px;
+    background-color: rgb(118, 47, 47);
+    color: white;
+}
+
+.title {
+    padding: 20px; 
+    color: rgb(118, 47, 47); 
+    text-decoration:underline ;
+}
